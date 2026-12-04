@@ -1,0 +1,5 @@
+node_modules/
+dist.rar
+.taste-skill/
+.DS_Store
+*.log

@@ -1,0 +1,25 @@
+{
+  "id": "upc-dev-0001",
+  "variant": "developer",
+  "number": "0001",
+  "badgeNo": "UPC-DEV-001",
+  "title": "林栖",
+  "enName": "LIN QI",
+  "handle": "@linqi-dev",
+  "subtitle": "前端架构 · 3D 图形开发",
+  "department": "计算机科学与技术学院 · 2023 级",
+  "period": "2025 – 2026",
+  "themeColor": "#E6BB53",
+  "tags": ["TypeScript", "Three.js", "WebGL"],
+  "stats": [
+    { "value": "328", "label": "COMMITS" },
+    { "value": "46", "label": "PULL REQS" },
+    { "value": "06", "label": "MODULES" }
+  ],
+  "contributions": [
+    "主导 3D PCB 校园地图渲染引擎与 PBR 材质管线",
+    "构建 EasyEDA Pro 工程解析器与高清矢量贴图合成",
+    "设计前端组件体系与交互式视角控制框架"
+  ],
+  "seed": 1042
+}

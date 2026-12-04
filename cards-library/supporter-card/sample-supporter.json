@@ -1,0 +1,25 @@
+{
+  "id": "upc-sup-0011",
+  "variant": "supporter",
+  "number": "0011",
+  "badgeNo": "UPC-SUP-001",
+  "title": "林墨",
+  "enName": "LIN MO",
+  "handle": "@linmo-upc",
+  "subtitle": "创始支持者 · 校园开源赞助人",
+  "department": "中国石油大学(华东) · 2021 级校友",
+  "period": "2025 – 2026",
+  "themeColor": "#E6BB53",
+  "tags": ["FOUNDING", "PATRON", "UPC"],
+  "stats": [
+    { "value": "TIER I", "label": "PATRON" },
+    { "value": "2025.06", "label": "SINCE" },
+    { "value": "NO.001", "label": "EDITION" }
+  ],
+  "contributions": [
+    "感谢你对 UPC 开源社团与校园数字文化项目的慷慨支持",
+    "每一份信任与陪伴，都在持续点亮校园创造者的星火",
+    "谨以此黑金纪念 PCB 卡致敬所有同行的支持者伙伴"
+  ],
+  "seed": 11001
+}

@@ -1,0 +1,1939 @@
+{
+  "schematics": {
+    "a0ce41aab6b24eb1b920350e7f61d81a": {
+      "name": "Schematic1",
+      "sheets": [
+        {
+          "name": "P1",
+          "id": 1,
+          "uuid": "50f55723c9734a32bf516c6f789f19a8"
+        }
+      ]
+    }
+  },
+  "pcbs": {
+    "52f2e025cd764912920ef329edc0da39": "PCB1",
+    "b85bae8aefce4b4fb320413ed945d5f7": "PCB9"
+  },
+  "panels": {},
+  "symbols": {
+    "7516506ab24040a29438d79f105eef28": {
+      "source": "dae013dc9fb24993ad62a51f9f80d9cd|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"特殊器件\"]",
+      "title": "Drawing-Symbol_A4",
+      "version": "1734002032",
+      "type": 20
+    },
+    "97bed4c361a7408b94ed55c2eec17cc1": {
+      "source": "337f98afd0264cae93d16cc3bf65754a|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "电阻",
+      "version": "1735194763",
+      "type": 2
+    },
+    "5bc9fb616a514043b2f70824339908d8": {
+      "source": "b5ebe8c44bb84c4d8cb5de2e1df26490|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "USB_Type-A",
+      "version": "1670498127",
+      "type": 2
+    },
+    "e95b2b5e315244e8b204776d11bb5942": {
+      "source": "19b915f47b9540e6be9971acc0ae677f|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "轻触按键x2",
+      "version": "1670480370",
+      "type": 2
+    },
+    "219ac4cd1da843a881a0d222f8e6a7ae": {
+      "source": "53696acee6564f51a11dea6c70b4caf0|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"开关\",\"旋转编码器\"]",
+      "title": "旋转编码器",
+      "version": "1654054015",
+      "type": 2
+    },
+    "778dee1f41764a6da0595cb59f9f6459": {
+      "source": "de98301ce1a547e38f5f754feee2f0e3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "CAP",
+      "version": "1660027387",
+      "type": 2
+    },
+    "6e23bf53ca33475ca1d5e29862221df1": {
+      "source": "9841bec286a14940adc93a25d5a03534|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Mark-Point",
+      "version": "1704946337",
+      "type": 2
+    },
+    "d87fcf6edc8a44b79187753434f48094": {
+      "source": "8e574fa236234c31be4d9f7128cd2c11|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "嘉立创二维码5x5",
+      "version": "1706250239",
+      "type": 2
+    },
+    "daef5e4a36dc4af580c0a9434fafab1e": {
+      "source": "bbbaf36dd1e14003a47dd41575f10543|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "立创·ESP32S3开发板",
+      "version": "1709712942",
+      "type": 2
+    },
+    "4fac8be2e80242aca425d981c1c40937": {
+      "source": "c6b940187557423eae4ff28bc33e1faa|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电阻\",\"可调电阻/电位器\"]",
+      "title": "3386P-1-103LF",
+      "version": "1716946203",
+      "type": 2
+    },
+    "801851d94f7341cd8d68f64c803cbe19": {
+      "source": "2e9f04ed8246407db6aeeedff6aeec00|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "10uH ±10%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电感/线圈/变压器\",\"贴片电感\"]",
+      "title": "SDFL1608S100KTF",
+      "version": "1736570407",
+      "type": 2
+    },
+    "6cb562e1262643f3bfd5dc8110365c7a": {
+      "source": "9b22c8ce281e45e586f53e833f42da4a|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "CapAcitance",
+      "version": "1670465795",
+      "type": 2
+    },
+    "d9f65cd2c54d4312b65c8ae30cfca0ae": {
+      "source": "d1642d60fb0841df8a3e401de6dcab0b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]",
+      "title": "LED_TH-R",
+      "version": "1653042086",
+      "type": 2
+    },
+    "a36955a6478949409b86b504ad5d17c7": {
+      "source": "b8dc768e95c648b7820c4c5894134ac8|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"连接器\",\"排针\"]",
+      "title": "HDR_1x1",
+      "version": "1653980262",
+      "type": 2
+    },
+    "cf84f2e9956f4a699c729a8192cab5e1": {
+      "source": "235e4baaddda448d81b8d004f741a7a9|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "螺丝孔",
+      "version": "1670500348",
+      "type": 2
+    },
+    "3d691d8556754a84b6e2f34b0074c61a": {
+      "source": "65a90e7a79e4457fa967606221a60611|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "HDR-F-2.54_2x2",
+      "version": "1654070481",
+      "type": 2
+    },
+    "b4682233455a4061901965142e7e8b56": {
+      "source": "199808136b604a53a659f662ca8b68d9|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Key_TH_3.5x6x4.3",
+      "version": "1670485282",
+      "type": 2
+    },
+    "513056d671c44e928ee3a8cb6bd335dd": {
+      "source": "86279fd2039c4bbfaa24f18277418927|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电感/线圈/变压器\",\"贴片电感\"]",
+      "title": "CMI321609VR27KT",
+      "version": "1704427553",
+      "type": 2
+    },
+    "786a77edd3464de094be2f67904dca88": {
+      "source": "6d9003a8ad6d40859f8f0cf41000e775|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"晶体管\",\"场效应管(MOSFET)\"]",
+      "title": "N_MOS",
+      "version": "1654051003",
+      "type": 2
+    },
+    "5fc2ddac4b544c58a698ca95c9cac6b4": {
+      "source": "f2e3f66bd97a4bf48271a86e7b539532|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "LED_G",
+      "version": "1652432173",
+      "type": 2
+    },
+    "38e2e1a79a1f4361a0a3356fedb7d487": {
+      "source": "26ad78704bac411cb5d6b13b13cb2742|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"三极管/MOS管/晶体管\",\"三极管(BJT)\"]",
+      "title": "NPN",
+      "version": "1669693701",
+      "type": 2
+    },
+    "971fcaafeab341ef99135b28e580d029": {
+      "source": "2535a55523634ca7b97b431ec790f6d8|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"二极管\",\"通用二极管\"]",
+      "title": "D_1N4007",
+      "version": "1660027661",
+      "type": 2
+    },
+    "2acbefbbf1d34422a5d16a921275fe88": {
+      "source": "574e4a0ebebd4f93837266baeff2ce10|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "10uH ±10%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电感/线圈/变压器\",\"贴片电感\"]",
+      "title": "SDFL2012S100KTF",
+      "version": "1736570448",
+      "type": 2
+    },
+    "a41631d588ed4a03ad44bd80fac13183": {
+      "source": "6b14227b854a4611ad9d19f351b8736f|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"开关\",\"轻触开关\"]",
+      "title": "轻触按键",
+      "version": "1658129959",
+      "type": 2
+    },
+    "0af48cf50f1a43468d510e8b8083d443": {
+      "source": "4b9e7c1eba2649dbb39484caceef75ee|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "LED_B",
+      "version": "1652432203",
+      "type": 2
+    },
+    "bf30a1af799f4b6f951dc5bc3f8daaa3": {
+      "source": "2a51cfda67624c33addf6e3669e076f1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电源管理\",\"线性稳压器(LDO)\"]",
+      "title": "AMS1117_OLD",
+      "version": "1654651955",
+      "type": 2
+    },
+    "c03478b0bd44486cbe394d9021f04129": {
+      "source": "c23be017b6634dc197de650ddc68ca1d|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]",
+      "title": "LED_R",
+      "version": "1652432126",
+      "type": 2
+    },
+    "5ce00e9a7321448d806c55fcb4871e84": {
+      "source": "c019c553df184ae9bce0de7cbc007194|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"连接器\",\"排针\"]",
+      "title": "MTP125-1105S1",
+      "version": "1688012222",
+      "type": 2
+    },
+    "a28356cb2da94a2c8f92d40b44f4bb6a": {
+      "source": "a4c3c01fd0d548699bfe83c670a963f8|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"工控电气\",\"电源连接器\"]",
+      "title": "DC电源接口",
+      "version": "1670408734",
+      "type": 2
+    }
+  },
+  "footprints": {
+    "53e4920b7edf4f0d9672a0f095842ebc": {
+      "title": "R0603",
+      "source": "50b4943912284dab97752312e589e9e2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1720420739",
+      "type": 4,
+      "desc": ";0603;-;1206;1608;0201;SMD;0805;---;2.2KR;R0603;R603;603;插件;Res2;0603R;ESD0603;0603-S;0603-R;LC-0603_R;RES0603;RES0603-SMD-2P;5101%;Res0603;ROHM Semiconductor",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "f72a31396ad947b68a94da991eaef7c2": {
+      "title": "USB_ Type-A",
+      "source": "4e3aa304ccb64e3fbd8909b2d4f8cc2d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670498261",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "3831b0932b894d00ad23eecf986604e6": {
+      "title": "Key_SMD_3x4x2",
+      "source": "a93d384b503741459fe3e064ca52ef81|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670480151",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "6cd3d6921b3f4d15ba76526708f0ab5f": {
+      "title": "旋转编码器",
+      "source": "46f8cd0b8df74f74a530f1940622346f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670487113",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "8783383212414b45bdbe33f47dbd59ad": {
+      "title": "C_Ele_SMD_3x5.4mm",
+      "source": "ba4776a1ddb44e77a928d51df9992c51|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466035",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "469e14c57ccd409996d30c651ade2f03": {
+      "title": "Mark-Point-1mm",
+      "source": "73fd41b301874c8da0eb9ddda973ba19|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1704946616",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "ddc59676bac84d43b61aa611bb41e16e": {
+      "title": "JLC-QRCODE-5x5",
+      "source": "d1d23ef3df0440209f3e5462b35bf6f9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1706250078",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "3aff9dc033f94d11a1f70514c3c76ba2": {
+      "title": "DIP-40_L20.32-W51.66-P2.54-LS15.24_OLD",
+      "source": "b75d6a7401fe45a8bc5dd346d8f290bb|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1709712942",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "d2809977853f4d36add19349afc32bb5": {
+      "title": "R_3386P",
+      "source": "448cb13b327c4750a12a431fa13f74a7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670465396",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "b6a0a11f295b4be7b4b5ec4115219d96": {
+      "title": "L0603",
+      "source": "369762e5ba6942f8b95f861c27425f7c|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1736132406",
+      "type": 4,
+      "desc": ";0603;SMD;-;0201;0402;1608;SMD,1x1.7mm;SMD,1x1.6mm;SMD160808;0602;L0603;FB-0603;0603-L;120R2A;C0603;MPZ1608S221AT000100M/220R;FB_0603;0630;0603_L;FBEAD/,0Ohm,1KOhm,400mA,SMDSOLDERING;00603;1.6x0.8mm;磁珠0603;BEAD-0603;DIP",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"IND-SMD\"]"
+    },
+    "8ea176ef7ccd4170a7f83412a45423b4": {
+      "title": "C0603",
+      "source": "76d6c29a47804db487f8a92b2621751b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1734501471",
+      "type": 4,
+      "desc": ";0603;1206;0805;0201;/;---;-;SMD;C0603;AAAAAA1;c0603;0603封装;Cap;CAP;0604;C0603_L;0603-CAP;1608;0704",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "0413bc2c732f42ca8e9cac93a5e4fbf9": {
+      "title": "Res_1/8W",
+      "source": "925316fa6fb049259b3c5058c8403c28|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670464989",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "eecdd03a761643bf8191510c78c63bc2": {
+      "title": "Res_3W",
+      "source": "fbf83e9aa089401387ac12446f669a74|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670464848",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "ce51c62093d64338afb71f942621ff32": {
+      "title": "R2010",
+      "source": "074a14b71d334814aaaf04a30e5ad8e8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1652422108",
+      "type": 4,
+      "desc": ";2010;R2010;1210;SMD-2P;-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "78e4e47f372942b4af758af3eef7c386": {
+      "title": "R0805",
+      "source": "6cfdf2d0c1ca4752bd1a0125f55b71e9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1667381300",
+      "type": 4,
+      "desc": ";0805;0603;-;---;1;SMD;R0805;测试元器件002;LC-0805_R;RES-SMD_L1.9-W1.2;0402;RES SMD 100K OHM 5% 1/8W 0805;10K-B3950-0805;0805R;R0402;R0805_L;0805贴片压敏电阻35V;R 0805_M;RES;SMD-2P;RES-SMD;0502",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "59b98af6338c4a96b28a75fc462eb661": {
+      "title": "C0402",
+      "source": "14a08379d3874582bdd84020bde81eba|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651210464",
+      "type": 4,
+      "desc": ";0402;1812;1507;1808;-;0;C0402;C1210;01005",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "574399592fb947838b5c3c6bbb02650f": {
+      "title": "LED_TH-3mm",
+      "source": "28289749289f49f5919163113bd4b8a8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670467433",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "51c5fc7e12d44863bf6e1f21cf688d9a": {
+      "title": "HDR-TH_1P-V-M_XKB_X4611WV-01I-C28D40",
+      "source": "212084a0803f432e9854164e283a07a9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1718872061",
+      "type": 4,
+      "desc": ";插件,P=2mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "c6e42e026af04e38b987e7bad4a29181": {
+      "title": "M2螺丝",
+      "source": "81d4187e7e1248208e912ad117ed464d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1683508763",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "90b78e07727e48e2a563478cbb44fa87": {
+      "title": "HDR-TH_4P-P2.54-V-F-R2-C2-S2.54",
+      "source": "be170f5a481847c6acc690549ba4e0d3|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1671667619",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;DIP,P=2.54mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "b203b25bf4de4ebf8d4bd6c883ca18cb": {
+      "title": "Key_TH_3.5x6x4.3",
+      "source": "5955de39c0694039a8eb52ecbe941240|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670485293",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "1664d8acfec24c20a2a18bf1ca8dd1bd": {
+      "title": "L1206",
+      "source": "784a255cccaa4c4c96875a64538eb5f0|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1652415950",
+      "type": 4,
+      "desc": ";1206;SMD;1812;-;L1206;120ohm_100MHz;L0805;-L1206;3.2x1.6mm;磁珠1206;SMD,1.6x3.2mm;SMD_L3.2-W1.6",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"IND-SMD\"]"
+    },
+    "88247ccfb94546ff9afe7bd3b66411ff": {
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "source": "bdad16194d454cb292a50525f39c3ffd|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651211575",
+      "type": 4,
+      "desc": ";SOT-23-3;CPH-3;SOT-23;SOT-23(TO-236);SOT-23B-3;SOT-23A-3;SOT-3;SOT-223-3;TO-236-3,SC-59,SOT-23-3;SOT-23-3L;TO-23(TO-236);TO-236-3;SOT-323(SC-70);SOT-323-6;TO-236AB;-;SOT-223;SOT-323-3;SOT23-3;PG-SOT23-3;SUPERSOT-3;SOT-23F-3;SMD;SOT23;SOT-23-3S;SOT-23S;SOT-23N;SOT-23R;SOT-23(SOT-23-3);TO-236;SOT-23A;---;TO-236-3, SC-59, SOT-23-3;SOT-23F-3L;SOT-23L;SOT-23E;TSOT-23-3;SC-59-3;SOT-23-3A;SOT-23-3_1.3x2.9x1.90P;SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR;PG-SOT23;SOT-23-3_L2.9-W1.3-P0.95-LS2.4-BL;SOT-23-3_L2.9-W1.3;SGM2203-3_3AYN3LG_TR_SGM2203-3_;SOT-23-3_L2.9-W1.3-P1.90-LS2.4;SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BL;SOT-23-3_L2.9-W1.3-P1.90-LS2.40;SOT-23-3_L2.9-W1.3-P1.90-LS2.40-BL;SOT-23-3_L2.9-W1.6-P1.90-LS2.4;SOT_233_W;LC-SOT-23(SOT-23-3);SMT_SOT-23-3;SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR;SOT-23-3_L2.9-W1.3-P1.90-LS2.3-BL;BAT54S;SOT23A;MCP;SOT-23-3-11;SOT-23-3(TO-236-3);SOT-23(SOT-236);SOT-23R-3;SOT-523(SC-75);SST-3;SOT-23-5;UMAX-8;SC-70-3;DIP-24;SOT23-3-W1.3;SOT23-G;SuperSOT-7;SOT-23-3(TO-236);SOT-23(2.9x1.3);SOT-23-W1.3;SOT-323;TSOT23-3;SOT-23_W1.3;SOT23-3L;SOT23_L;SOT23G-3;TSOT-26;SOT-23F",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOT-23-3\"]"
+    },
+    "b747031711e74c8db6427fb8b7592fe8": {
+      "title": "LED_0805",
+      "source": "68333375c7d24c32980bd055e85207cf|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670467270",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "bfd6abfdb6534a05a0f11b0f535141d8": {
+      "title": "S8050_SOT-23",
+      "source": "e5f991e359ef4117a792231e66df182b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670469930",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "3f77e3ec28f44f4bb3b5f7eb4fa75262": {
+      "title": "SMA_1N4007",
+      "source": "e1669f0950ea4d5f99f7310a7f6c62cb|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670468997",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "1bd085d0317449dfb6e64e3419dc52aa": {
+      "title": "L0805",
+      "source": "4bbe74e830514a4eb6348a9315a713bd|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651214680",
+      "type": 4,
+      "desc": ";0805;SMD;-;SMD,1.6x2mm;0806;1008;1206;SMD,1.7x2.3mm;SMD,1.2x2mm;120R;FB-0805;L0805;R0805;6-0805_M;磁珠0805;SMD0805;2.2uH;EBMS2012-601;1.2x2mm;2012",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"IND-SMD\"]"
+    },
+    "53223ea45c854f96a8cd36b752fa6be5": {
+      "title": "Key_SMD_12x12x7.3",
+      "source": "c97dd99dd5ad4ccc8142423b8199064e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670481587",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "10c2aeeaa5f84b029adf7ae4dc33b6ee": {
+      "title": "Key_SMD_3.6x6.1x2.5",
+      "source": "c90f2d5505ba4794a6cd83a2b946fca5|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670480653",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "f54a1a927204440cadafad49e5aa1e94": {
+      "title": "Key_SMD_4.2x3.2x2.5",
+      "source": "1977687412c74135a4f535aa8afeffb8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670481236",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "ec6dbe9d7a604807b6d2f3c8b515772a": {
+      "title": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0-2",
+      "source": "737533b66aab47a19e01271bd16094f1|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1711511675",
+      "type": 4,
+      "desc": ";SMD;SMD,6x6mm;6x6x4.3mm;SW-SMD;-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SW-SMD\"]"
+    },
+    "908e1c09eaee40559c56ec56a4f90774": {
+      "title": "SOT_223",
+      "source": "a4fd29566f9f4e93a20b3cb8e3ee005f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670487497",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "d3c1b9377294424fa7b968e6333285b3": {
+      "title": "R0201",
+      "source": "06a23c486b334e92b418046d48fbfed7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651211102",
+      "type": 4,
+      "desc": ";0201;-;SMD;0402;R0201",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "6a1ef701c8c046f1a86d6b5ead18fd34": {
+      "title": "R0402",
+      "source": "df9dfd54cabd403f88cae9927dcd418d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1733220397",
+      "type": 4,
+      "desc": ";0402;-;0603;SMD;---;0201;TC02;R0402;LC-0402_R;0402R;RES0402;RES-SMD",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "611cb4ef41f74fd6bb9d7a2e455c85c8": {
+      "title": "LED_0603",
+      "source": "78aca475123941b7aea1e11e170ac742|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466657",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "679e191895b645c0a0db7daddeef74b3": {
+      "title": "C_Ele_SMD_5x5.4mm",
+      "source": "bf44ba33fc964b5f8c8846b8671e9565|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466103",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "c2233f30e3f3452180186b0d4d7be91c": {
+      "title": "HDR-TH_5P-P2.54-V-M",
+      "source": "5674daca25334cc8852b80aa853eefb5|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1665381245",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;直插,P=2.54mm;SIP-5_2.5x12.7x2.54P;-;TH-5P;2.54x5;SIP5_2_54;TH-5PIN;插件;TH-5P,P=2.54mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "306dbb3519d2405f9ae52da5f51c1911": {
+      "title": "DC-2.0",
+      "source": "d9dd2a3a142d43c4917c3e2b2f064a89|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670479265",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    }
+  },
+  "devices": {
+    "cf9f5b6546d7453cbdb589f3fc3d2c73": {
+      "title": "Drawing-Symbol_A4",
+      "attributes": {
+        "Company": "嘉立创EDA",
+        "Drawed": "",
+        "Reviewed": "",
+        "Part Number": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "@Project Name": "",
+        "@Page Count": "",
+        "@Update Date": "",
+        "@Create Date": "",
+        "@Schematic Name": "",
+        "@Page No": "",
+        "@Page Name": "",
+        "Name": "",
+        "@Create Time": "",
+        "@Update Time": "",
+        "Border": "1",
+        "Width": "1170",
+        "Height": "825",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Blade Width": "10",
+        "Color": "",
+        "Title Block Position": "3",
+        "Title Block": "1",
+        "@Board Name": "",
+        "Symbol": "7516506ab24040a29438d79f105eef28",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "bc676184ec9748d7b372ad543982403a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1734002032",
+      "custom_tags": "[\"特殊器件\",\"\"]"
+    },
+    "37aafd7420274c4ea96e7ab328c97f7f": {
+      "title": "Res_0603",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "0603",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "53e4920b7edf4f0d9672a0f095842ebc",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "10K",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "f61af53b8d604d888b6dd9daa1a301b0|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653975500",
+      "custom_tags": "[\"电阻\",\"贴片电阻\"]"
+    },
+    "0e44ddc68dba4a6086ef3e06866d24e5": {
+      "title": "USB_ Type-A",
+      "attributes": {
+        "Symbol": "5bc9fb616a514043b2f70824339908d8",
+        "Designator": "USB?",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Footprint": "f72a31396ad947b68a94da991eaef7c2",
+        "Supplier Footprint": "插件",
+        "3D Model": "0a0bfc60af8549fa93b7465d8aaf02b1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "USB-A-TH__USB-AF-90",
+        "3D Model Transform": "612.05,551.18,446.85,0,0,0,0,-15.75,-157.48",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "89a6c65793d0435e82c9261cb4a1ace2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670498455",
+      "custom_tags": "[]"
+    },
+    "f8e9afc4fa9646138fbabe313a59ab31": {
+      "title": "Key_SMD_3x4x2",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Name": "",
+        "Supplier Footprint": "SMD",
+        "Symbol": "e95b2b5e315244e8b204776d11bb5942",
+        "Footprint": "3831b0932b894d00ad23eecf986604e6",
+        "3D Model": "63599cce708d48afbce1b0db00354477|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-SMD_L4.0-W2.9-H2-LS5.0",
+        "3D Model Transform": "196.85,114.17,79.13,0,0,0,0,0,0",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "6e22b04c7e6e4f109c9d01e3fd10168f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670480541",
+      "custom_tags": "[]"
+    },
+    "bc69d541c7f24ca1b29fff4e4e8649e2": {
+      "title": "EC11E15244B2",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Supplier Footprint": "插件",
+        "Symbol": "219ac4cd1da843a881a0d222f8e6a7ae",
+        "Footprint": "6cd3d6921b3f4d15ba76526708f0ab5f",
+        "3D Model": "b9ea73ddb58141e1968840257f42eaba",
+        "3D Model Title": "SW-TH_EC11XXXXXXXX-L11.7-W12.0-H24.5-P2.5-LS14.5",
+        "3D Model Transform": "495.15,578.7,1102.28,0,0,0,0,0,-120",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "4d3d524321e84d9583955dd022418fd8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670487135",
+      "custom_tags": "[\"开关\",\"旋转编码器\"]"
+    },
+    "05168bd17bde45d5a0816a90384c6cae": {
+      "title": "C_Ele_SMD_3x5.4mm",
+      "attributes": {
+        "Supplier Footprint": "SMD,3x5.4mm",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "778dee1f41764a6da0595cb59f9f6459",
+        "Designator": "C?",
+        "Footprint": "8783383212414b45bdbe33f47dbd59ad",
+        "3D Model": "0132c3d3fdbf4fd987f710a97e7a5b5d",
+        "3D Model Title": "CAP-SMD_BD3.0-L3.3-W3.3-H5.3",
+        "3D Model Transform": "129.9,149.58,209.06,-90,0,0,0,0,0",
+        "Value": "10uF",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "cba3631a2e634182b2c887169e279b39|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466150",
+      "custom_tags": "[]"
+    },
+    "2fe087b4181248f1aa37a698a0161314": {
+      "title": "Mark-Point",
+      "attributes": {
+        "Designator": "MARK?",
+        "Add into BOM": "no",
+        "Convert to PCB": "yes",
+        "Symbol": "6e23bf53ca33475ca1d5e29862221df1",
+        "Name": "",
+        "Footprint": "469e14c57ccd409996d30c651ade2f03",
+        "Description": "Mark点"
+      },
+      "description": "Mark点",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "903ebfe7fafa4ba2ab7369e91957d56a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1704946685",
+      "custom_tags": "[]"
+    },
+    "5620676ef85549d2ae0b529a5be8724a": {
+      "title": "嘉立创二维码5x5",
+      "attributes": {
+        "Name": "",
+        "Designator": "U?",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "d87fcf6edc8a44b79187753434f48094",
+        "Footprint": "ddc59676bac84d43b61aa611bb41e16e",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "96ea1e63ef8c4b43aa745b444407be3e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1706250187",
+      "custom_tags": "[]"
+    },
+    "e63d1b91c18c4e3d951b9a1b0fb88cd5": {
+      "title": "立创·ESP32S3开发板",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Symbol": "daef5e4a36dc4af580c0a9434fafab1e",
+        "Name": "",
+        "Designator": "U?",
+        "Footprint": "3aff9dc033f94d11a1f70514c3c76ba2",
+        "Description": "立创·ESP32S3开发板正面芯片面"
+      },
+      "description": "立创·ESP32S3开发板正面芯片面",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "d4e949479f2f478586f51d823bb24a5e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1709713065",
+      "custom_tags": "[]"
+    },
+    "705311024d44498faa8ef2bf7d9ad31d": {
+      "title": "R_3386P",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "PR?",
+        "Symbol": "4fac8be2e80242aca425d981c1c40937",
+        "Footprint": "d2809977853f4d36add19349afc32bb5",
+        "3D Model": "6a25d8a4450b4318959c1cd98efa6b0c|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-ADJ-TH_3P-L9.5-W9.5-P2.54-BR-BS",
+        "3D Model Transform": "375.19,375.19,387,-90,0,0,0,0,-197",
+        "Value": "10K",
+        "Supplier Footprint": "直插",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "35e28f7ec3d84b3f890a852b74616e47|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1714137099",
+      "custom_tags": "[]"
+    },
+    "7a02dbe645c84f72a25f97bb1870f111": {
+      "title": "L_0603",
+      "attributes": {
+        "Supplier Footprint": "L0603",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "801851d94f7341cd8d68f64c803cbe19",
+        "Designator": "L?",
+        "Footprint": "b6a0a11f295b4be7b4b5ec4115219d96",
+        "3D Model": "2bc5ec593d464d6ba9807aec0b5673c2",
+        "3D Model Title": "L0603_L1.6-W0.8-H0.5_BEAD",
+        "3D Model Transform": "62.992,31.496,0,180,0,0,0.094,0.629,0",
+        "Value": "10uH",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "edbd3c88a5354798a167efcb04f7b6a2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664265630",
+      "custom_tags": "[]"
+    },
+    "cc769da35c16498599fdffb180da8363": {
+      "title": "CAP_0603",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "C?",
+        "Supplier Footprint": "0603",
+        "Symbol": "6cb562e1262643f3bfd5dc8110365c7a",
+        "Footprint": "8ea176ef7ccd4170a7f83412a45423b4",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "4e48d71315ce4d4c9f2ca294a3b1380b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670465822",
+      "custom_tags": "[]"
+    },
+    "08ed70664819454aa3d917c070b075f4": {
+      "title": "Res_AXIAL-1/8W",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "轴向引线",
+        "Value": "10kΩ",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "0413bc2c732f42ca8e9cac93a5e4fbf9",
+        "3D Model": "b2b5ae7ae4c642178fe0039925c86a3f",
+        "3D Model Title": "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+        "3D Model Transform": "282.86,66.88,253.09,0,0,0,0,0,-191",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "ae42f03710d44bb98136b5064593650d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670465064",
+      "custom_tags": "[]"
+    },
+    "59dd020a6a844da78db982fedf1cfd3d": {
+      "title": "Res_AXIAL-3W",
+      "attributes": {
+        "Name": "={Value}",
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "轴向引线",
+        "Value": "10kΩ",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "eecdd03a761643bf8191510c78c63bc2",
+        "3D Model": "9feba23d1d1b47a8a9d207b2912318fc",
+        "3D Model Title": "RES-TH_BD5.0-L15.5-P19.50-D0.8",
+        "3D Model Transform": "799.21,196.3,393.7,0,0,0,0,0,-180",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "764ac088a61c4401ab89998556ba0207|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1735194763",
+      "custom_tags": "[]"
+    },
+    "cc476ea7d3894c839980276c95ab8a78": {
+      "title": "Res_2010",
+      "attributes": {
+        "Supplier Footprint": "2010",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Designator": "R?",
+        "Footprint": "ce51c62093d64338afb71f942621ff32",
+        "3D Model": "dbc57748ea604fd2b52740a9d4619b5e",
+        "3D Model Title": "R2010_L5.0-W2.5-H0.6",
+        "3D Model Transform": "196.85,98.425,0,0,0,0,0,-0.0005,0",
+        "Value": "10K",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "d7c165bfff55405f807b2a9578e0256f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664429873",
+      "custom_tags": "[]"
+    },
+    "4e58e1ec043041b2bb8b5f6707d144fb": {
+      "title": "Res_0805",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "0805",
+        "Value": "10K",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "78e4e47f372942b4af758af3eef7c386",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+        "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b369dfa5dc6b4e19b2b71ef8a6565926|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664245052",
+      "custom_tags": "[]"
+    },
+    "681260db557f4ac6aa9d4034912d18f8": {
+      "title": "CAP_0402",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "C?",
+        "Supplier Footprint": "0402",
+        "Symbol": "6cb562e1262643f3bfd5dc8110365c7a",
+        "Footprint": "59b98af6338c4a96b28a75fc462eb661",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "10506e995ed4446881f16e91c0e7c1e0|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670465838",
+      "custom_tags": "[]"
+    },
+    "cc4ef1d89fc44ddcb3fbb7308b8197fb": {
+      "title": "LED_TH-R_3mm",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "LED?",
+        "Symbol": "d9f65cd2c54d4312b65c8ae30cfca0ae",
+        "Footprint": "574399592fb947838b5c3c6bbb02650f",
+        "3D Model": "a497c992633541038a38947cdc58012f",
+        "3D Model Title": "LED-TH-3mm_R",
+        "3D Model Transform": "141.274,153.327,0,0,0,0,-5.984,0,-137.795",
+        "Supplier Footprint": "插件",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "98f5986ea3be4f358cd4d6bbefafc817|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670467455",
+      "custom_tags": "[]"
+    },
+    "c83a70f614994cd6a29dbbc4fc193554": {
+      "title": "HDR-M_2.54_1x1P",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "H?",
+        "Supplier Part": "C81276",
+        "Supplier Footprint": "插件",
+        "Symbol": "a36955a6478949409b86b504ad5d17c7",
+        "Footprint": "51c5fc7e12d44863bf6e1f21cf688d9a",
+        "JLCPCB Part Class": "Extended Part",
+        "3D Model": "95857080d3cc4057a19a22ccce05e171",
+        "3D Model Title": "HDR-TH_1P-V-M_XKB_X4611WV-01I-C28D40",
+        "3D Model Transform": "78.74,79.1337,0,0,0,0,0,0,-110.236",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "97bf862a0dce4516a76e61dabd3a1a15|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654677642",
+      "custom_tags": "[\"连接器\",\"排针\"]"
+    },
+    "7210659ebd614350b35aac9783b02f83": {
+      "title": "M2螺丝",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SCREW?",
+        "Name": "",
+        "Supplier Footprint": "插件",
+        "Symbol": "cf84f2e9956f4a699c729a8192cab5e1",
+        "Footprint": "c6e42e026af04e38b987e7bad4a29181",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "8145f70367094e36a31db46ff7f1e74d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1704946135",
+      "custom_tags": "[]"
+    },
+    "79a3ec73f6c3449c98f33584859da11f": {
+      "title": "HDR-F_2.54_2x2",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "H?",
+        "Supplier Part": "C92273",
+        "Supplier Footprint": "插件",
+        "Symbol": "3d691d8556754a84b6e2f34b0074c61a",
+        "Footprint": "90b78e07727e48e2a563478cbb44fa87",
+        "3D Model": "870c884146ee4765973edc845f10b7af",
+        "3D Model Title": "HDR-TH_4P-P2.54-F-LI-2X2P",
+        "3D Model Transform": "215.7476,196.85,0,0,0,0,0,0,-118.11",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "265121c3efce4f2792f1c9c902d37525|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1657092852",
+      "custom_tags": "[\"连接器\",\"排母\"]"
+    },
+    "15f1d2546ffb452fabdaf5a63985ca0b": {
+      "title": "Key_TH_3.5x6x4.3",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Name": "",
+        "Supplier Footprint": "插件",
+        "Symbol": "b4682233455a4061901965142e7e8b56",
+        "Footprint": "b203b25bf4de4ebf8d4bd6c883ca18cb",
+        "3D Model": "c3523f9014d949d7ba5445190a317899|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_L6.0-W3.5-H5.0-P6.5",
+        "3D Model Transform": "308.49,137.8,335.08,0,0,0,0,0,-129.92",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "9df870e505794ec985c33b7b25c00480|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670485466",
+      "custom_tags": "[]"
+    },
+    "5b59e2e9d49e4225831362b6bb612bb4": {
+      "title": "L_1206",
+      "attributes": {
+        "Supplier Footprint": "L1206",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "513056d671c44e928ee3a8cb6bd335dd",
+        "Designator": "L?",
+        "Footprint": "1664d8acfec24c20a2a18bf1ca8dd1bd",
+        "3D Model": "85bdab7b3d4c4074b81d208eb5e865b3",
+        "3D Model Title": "L1206_L3.2-W1.6-H1.1",
+        "3D Model Transform": "125.984,62.835,0,0,0,0,0,0,0",
+        "Value": "10uH",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "3ae5887877f0454f9c3519587415b486|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653034941",
+      "custom_tags": "[\"电感/线圈/变压器\",\"贴片电感\"]"
+    },
+    "4dfd50b7d2d34a64abebf5fcabd6b903": {
+      "title": "AO3400A_N",
+      "attributes": {
+        "Supplier Footprint": "SOT-23",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "786a77edd3464de094be2f67904dca88",
+        "Designator": "Q?",
+        "Footprint": "88247ccfb94546ff9afe7bd3b66411ff",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+        "Supplier Part": "C700953",
+        "Description": "类型:N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):5.2A;功率(Pd):1W;导通电阻(RDS(on)@Vgs,Id):35mΩ@10V,5A;阈值电压(Vgs(th)@Id):1.5V@250μA;"
+      },
+      "description": "类型:N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):5.2A;功率(Pd):1W;导通电阻(RDS(on)@Vgs,Id):35mΩ@10V,5A;阈值电压(Vgs(th)@Id):1.5V@250μA;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "84f69a83e2c34d168d19d16f0d252938|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654051130",
+      "custom_tags": "[\"晶体管\",\"场效应管(MOSFET)\"]"
+    },
+    "ba4fa4bd9bf14ce496747910728073d1": {
+      "title": "LED_0805-G",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "LED?",
+        "Symbol": "5fc2ddac4b544c58a698ca95c9cac6b4",
+        "Footprint": "b747031711e74c8db6427fb8b7592fe8",
+        "3D Model": "381ae4d721d6485eaad9d0ca067812b5",
+        "3D Model Title": "LED-0805_G",
+        "3D Model Transform": "63.9,39.8,31.9,0,0,0,0,0,0",
+        "Supplier Footprint": "0805",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "9a2c81c7c711447282ed038dcac46c66|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670467316",
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]"
+    },
+    "e5fb72d73dc8448cb67549139aa1c6dc": {
+      "title": "S8050_SOT_NPN",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "Q?",
+        "Supplier Footprint": "SOT-23",
+        "Symbol": "38e2e1a79a1f4361a0a3356fedb7d487",
+        "Footprint": "bfd6abfdb6534a05a0f11b0f535141d8",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.6,114.12,41.29,180,0,0,0,0,-3",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "eed7fb8cc9f9408d8af789dde927a9da|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670470143",
+      "custom_tags": "[\"晶体管\",\"三极管(BJT)\"]"
+    },
+    "8300c8b538bd408a9c11dd4071ad1952": {
+      "title": "D_1N4007",
+      "attributes": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "971fcaafeab341ef99135b28e580d029",
+        "Designator": "D?",
+        "Footprint": "3f77e3ec28f44f4bb3b5f7eb4fa75262",
+        "3D Model": "4f1e9ef2303f48b48aa8ce0cacf8d7b1",
+        "3D Model Title": "SMA_L4.4-W2.8-LS5.4-RD",
+        "3D Model Transform": "204.7,102.4,82.7,0,0,0,0,0,0",
+        "Name": "",
+        "Supplier Footprint": "SMA",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "32b9630339694c0daaef2880e9bac485|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670469393",
+      "custom_tags": "[\"二极管\",\"通用二极管\"]"
+    },
+    "cc0d41cf0bbc4521af2063e63771ba64": {
+      "title": "L_0805",
+      "attributes": {
+        "Supplier Footprint": "L0805",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2acbefbbf1d34422a5d16a921275fe88",
+        "Designator": "L？",
+        "Footprint": "1bd085d0317449dfb6e64e3419dc52aa",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+        "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.001,0",
+        "Value": "10uH",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "fecb5914228e4bf69dff7c99ee2388e8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664265639",
+      "custom_tags": "[]"
+    },
+    "8f4355025557471eb7606dbdba2491e7": {
+      "title": "Key_SMD_12x12x7.3",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Name": "",
+        "Supplier Footprint": "SMD",
+        "Symbol": "a41631d588ed4a03ad44bd80fac13183",
+        "Footprint": "53223ea45c854f96a8cd36b752fa6be5",
+        "3D Model": "9a553bc0109b4973aab0040e5e3a7e3b|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "KEY-SMD_4P-L12.0-W12.0-H6.0-LS15.0-P5.0",
+        "3D Model Transform": "590.55,472.44,246.06,0,0,0,0,0,0",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "3a5f321f6cd5428dbd4c96cc287a13e2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670481716",
+      "custom_tags": "[]"
+    },
+    "183e9f6c7659470cbe35b71d76eff7e9": {
+      "title": "Key_SMD_3.6x6.1x2.5",
+      "attributes": {
+        "Symbol": "e95b2b5e315244e8b204776d11bb5942",
+        "Designator": "SW?",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Footprint": "10c2aeeaa5f84b029adf7ae4dc33b6ee",
+        "Supplier Footprint": "SMD",
+        "3D Model": "90d18ad19a7e424ebd3215e1b5dcb80c|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "KEY-SMD_2P-L6.0-W3.6-H2.5-LS8.0 COPY",
+        "3D Model Transform": "311.02,141.73,102.36,0,0,0,0,0,0",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "c6185d5b4c8e4904b90f2d23510568f7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670481148",
+      "custom_tags": "[]"
+    },
+    "ac6f7980b0cf4a99b60584f3d5cc19e4": {
+      "title": "Key_SMD_4.2x3.2x2.5",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Name": "",
+        "Supplier Footprint": "SMD",
+        "Symbol": "a41631d588ed4a03ad44bd80fac13183",
+        "Footprint": "f54a1a927204440cadafad49e5aa1e94",
+        "3D Model": "38f4e5ae1c0a49d7a4c1f95a650cdbea|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "KEY-SMD_4P-L4.2-W3.2-H2.5-LS4.6-P2.2",
+        "3D Model Transform": "184.97,125.98,98.82,0,0,0,0,0,0",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "3da087867fd5434691766b044fca7652|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670481469",
+      "custom_tags": "[]"
+    },
+    "caafc12cfc194aa8b6e83310d5ccc79a": {
+      "title": "Key_SMD_6x6x6.5",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "SW?",
+        "Supplier Footprint": "SMD",
+        "Symbol": "a41631d588ed4a03ad44bd80fac13183",
+        "Footprint": "ec6dbe9d7a604807b6d2f3c8b515772a",
+        "3D Model": "fbf4ceca6c4742d48614ab6a891ef981",
+        "3D Model Title": "SW-SMD_4P-L6.0-W6.0-P4.50-LS11.0",
+        "3D Model Transform": "330.708,251.968,0,0,0,0,0,-0.005,0",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "38690e16e46e4a15883656d00c4ea3a2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670480017",
+      "custom_tags": "[\"开关\",\"轻触开关\"]"
+    },
+    "f34c0f3660e04f01a14628d807fedcdb": {
+      "title": "LED_0805-B",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "LED？",
+        "Symbol": "0af48cf50f1a43468d510e8b8083d443",
+        "Footprint": "b747031711e74c8db6427fb8b7592fe8",
+        "3D Model": "15b3689d29af4f66b19acfbf3642d2c8",
+        "3D Model Title": "LED-0805_B",
+        "3D Model Transform": "79,49.2,39.4,0,0,0,0,0,0",
+        "Supplier Footprint": "0805",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "5f036eb4c69c478887c40f96b47ed9e8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670467335",
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]"
+    },
+    "a81a7f6e92314484a637f8773ec0a665": {
+      "title": "AMS1117",
+      "attributes": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "bf30a1af799f4b6f951dc5bc3f8daaa3",
+        "Designator": "U?",
+        "Footprint": "908e1c09eaee40559c56ec56a4f90774",
+        "3D Model": "925194bf9823436183a3e0b978a8d076|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+        "3D Model Transform": "279.84,255.85,68.86,90,0,0,0,0,0",
+        "Name": "={Manufacturer Part}",
+        "Supplier Footprint": "SOT_223",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "bf99809ca82c4beda38006a9b6ba7464|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670487543",
+      "custom_tags": "[]"
+    },
+    "4e51f807f1bc4de88c1c7bb25cc93e40": {
+      "title": "Res_0201",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "0201",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "d3c1b9377294424fa7b968e6333285b3",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Value": "10K",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "21bc68b800584b529da59dcd08ddec02|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664267281",
+      "custom_tags": "[]"
+    },
+    "893cae2f7b6c4caa86453294854fcaa0": {
+      "title": "Res_0402",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "0402",
+        "Symbol": "97bed4c361a7408b94ed55c2eec17cc1",
+        "Footprint": "6a1ef701c8c046f1a86d6b5ead18fd34",
+        "3D Model": "98c88bc2b9094f218f3a3e30a7012738",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "10K",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "91a2612de3e3479bbbf64adbcfa73f93|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653975400",
+      "custom_tags": "[\"电阻\",\"贴片电阻\"]"
+    },
+    "1e6f77b6a70041379c1b1100943fab30": {
+      "title": "LED_0603-R",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "LED?",
+        "Supplier Footprint": "0603",
+        "Symbol": "c03478b0bd44486cbe394d9021f04129",
+        "Footprint": "611cb4ef41f74fd6bb9d7a2e455c85c8",
+        "3D Model": "dd8257b0d61a4cd7b68939a056e08095",
+        "3D Model Title": "LED-0603_R",
+        "3D Model Transform": "58.72,29.4,22.03,0,0,0,0,0,0",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "2d606df000804394b878b41181f318c1|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1701866084",
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]"
+    },
+    "e77cfb42a4c7448da714befd2cbe9b89": {
+      "title": "C_Ele_SMD_5x5.4mm",
+      "attributes": {
+        "Supplier Footprint": "SMD,5x5.4mm",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "778dee1f41764a6da0595cb59f9f6459",
+        "Designator": "C?",
+        "Footprint": "679e191895b645c0a0db7daddeef74b3",
+        "Value": "10uF",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b9b84948e163407181a55e1de664bb7d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466205",
+      "custom_tags": "[]"
+    },
+    "981ee82a3a2a4776a57fb071b6040cd4": {
+      "title": "HDR-M_2.54_1x5P",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "H?",
+        "Supplier Part": "C358687",
+        "Supplier Footprint": "插件",
+        "Symbol": "5ce00e9a7321448d806c55fcb4871e84",
+        "Footprint": "c2233f30e3f3452180186b0d4d7be91c",
+        "3D Model": "47d466e4a34f4fc5bc626cf773a24dd5",
+        "3D Model Title": "HDR-TH_5P-P2.54-M-LI-1X5P",
+        "3D Model Transform": "499.999,100,0,0,0,0,0,0,-118.11",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "e999019a30fc45b6addfb63daf8ef2f8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653290871",
+      "custom_tags": "[\"连接器\",\"排针\"]"
+    },
+    "a09dbc32e77d4c2a8d5f76c899246579": {
+      "title": "DC-005_2.0",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "DC?",
+        "Supplier Footprint": "插件",
+        "Name": "",
+        "Symbol": "a28356cb2da94a2c8f92d40b44f4bb6a",
+        "Footprint": "306dbb3519d2405f9ae52da5f51c1911",
+        "3D Model": "f5f20b8a2308479b936ba3c2698865bb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "DC-IN-TH_DC-5520-1",
+        "3D Model Transform": "372.05,551.18,582.68,90,0,0,137.8,0,-149.61",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "3cc417dd3bff49b7ba748a61e93dc11c|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670479450",
+      "custom_tags": "[]"
+    }
+  },
+  "boards": {
+    "Board1": {
+      "schematic": "a0ce41aab6b24eb1b920350e7f61d81a",
+      "pcb": "52f2e025cd764912920ef329edc0da39"
+    }
+  },
+  "config": {
+    "title": "upc_map",
+    "cbbProject": 0,
+    "defaultSheet": "cf9f5b6546d7453cbdb589f3fc3d2c73",
+    "editorVersion": "2.2.40.3"
+  }
+}
